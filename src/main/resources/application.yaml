@@ -1,3 +1,15 @@
+
 spring:
-  application:
-    name: store-pc
+  jpa:
+    show-sql: false
+
+logging:
+  level:
+    root: WARN
+    com.lojapc: INFO
+
+springdoc:
+  api-docs:
+    enabled: false           
+  swagger-ui:
+    enabled: false
