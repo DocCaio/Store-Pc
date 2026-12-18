@@ -1,9 +1,11 @@
-package com.br.store_pc.domain.repository;
+package com.br.store_pc.repository;
 
-import com.br.store_pc.domain.Service;
+import com.br.store_pc.domain.Equipment;
 import org.springframework.data.jpa.repository.JpaRepository;
 
-public interface ServiceRepository extends JpaRepository<Service, Long> {
+public interface EquipmentRepository  extends JpaRepository<Equipment, Long> {
     boolean existsByNomeIgnoreCase(String nome);
     boolean existsByCpfIgnoreCaseAndNot (String nome, Long id);
+
+
 }

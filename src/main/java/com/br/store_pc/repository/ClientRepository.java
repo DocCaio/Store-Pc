@@ -1,4 +1,4 @@
-package com.br.store_pc.domain.repository;
+package com.br.store_pc.repository;
 
 import com.br.store_pc.domain.Client;
 import org.springframework.data.jpa.repository.JpaRepository;
