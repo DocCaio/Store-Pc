@@ -7,4 +7,4 @@ public interface ClientRepository extends JpaRepository<Client, Long> {
     boolean existsByCpf(String Cpf);
     boolean existsByCpfAndIdNot(String cpf,Long id);
 }
-}
+
