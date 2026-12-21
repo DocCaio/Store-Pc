@@ -1,4 +1,7 @@
-package com.br.store_pc.domain;
+package com.br.store_pc.dto;
+
+import com.br.store_pc.domain.Equipment;
+import com.br.store_pc.domain.EquipmentType;
 
 public record EquipmentResponse(
         Long id,
