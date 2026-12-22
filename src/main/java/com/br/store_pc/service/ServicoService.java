@@ -6,12 +6,11 @@ import com.br.store_pc.dto.ServiceResponse;
 import com.br.store_pc.exception.RecursoNaoEncontradoException;
 import com.br.store_pc.exception.RegraNegocioException;
 import com.br.store_pc.repository.ServiceRepository;
-import jakarta.transaction.Transactional;
-import org.springframework.stereotype.Service;
+import org.springframework.transaction.annotation.Transactional;
 
 import java.util.List;
 
-@Service
+@org.springframework.stereotype.Service
 public class ServicoService {
 
     private final ServiceRepository servicoRepository;
